@@ -1,0 +1,8 @@
+{
+  "name": "Remix: AI Video Generator",
+  "description": "Generate stunning watermark-free AI videos from text prompts and share them easily on social media.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
